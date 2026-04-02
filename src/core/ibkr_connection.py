@@ -173,18 +173,6 @@ class IBKRConnection:
                 if contract and symbol not in self.data_subscriptions:
                     self.data_subscriptions[symbol] = {'use_delayed': True}
     
-    def disconnect(self):
-        """Cierra la conexión con IBKR."""
-        if self.ib.isConnected():
-            self.ib.disconnect()
-            self.logger.info(f"Desconectado de IBKR (client_id: {self.client_id})")
-            
-    def ensure_connection(self):
-        """Asegura que hay una conexión activa a IBKR."""
-        if not self.ib.isConnected():
-            return self.connect()
-        return True
-    
     @classmethod
     def cleanup_all(cls):
         """Cierra todas las conexiones abiertas."""

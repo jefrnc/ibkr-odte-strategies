@@ -138,7 +138,7 @@ The system follows a modular architecture that separates concerns:
 ## Project Structure
 
 ```
-odte-ibkr-strats/
+ibkr-odte-strategies/
 ├── config/                   # Strategy configuration files
 ├── data/                     # Trading data and logs
 ├── logs/                     # System logs
